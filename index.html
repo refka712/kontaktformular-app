@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontaktformular</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Kontaktieren Sie uns</h1>
+
+    <form method="POST" action="process.php">
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" required>
+
+        <label for="email">E-Mail:</label>
+        <input type="email" name="email" id="email" required>
+
+        <label for="message">Nachricht:</label>
+        <textarea name="message" id="message" required></textarea>
+
+        <button type="submit">Senden</button>
+    </form>
+
+    <br>
+    <a href="liste.php">Alle Nachrichten anzeigen</a>
+</body>
+</html>
